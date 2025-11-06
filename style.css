@@ -1,0 +1,47 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #b43795, #c45985);
+      color: #fff;
+    }
+
+    .clock {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 40px 60px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .time {
+      font-size: 4rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+    }
+
+    .date {
+      font-size: 1.5rem;
+      margin-top: 10px;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 500px) {
+      .clock {
+        padding: 25px 35px;
+      }
+      .time {
+        font-size: 2.5rem;
+      }
+      .date {
+        font-size: 1.2rem;
+      }
+    }
